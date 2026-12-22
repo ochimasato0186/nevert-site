@@ -64,10 +64,31 @@ export default async function NoLookPage() {
             alt="NoLookのアプリ画面"
             style={{ display: "block", width: "100%", height: "auto", borderRadius: "12px" }}
           />
-          <figcaption style={{ fontSize: "13px", marginTop: "8px" }}>
-            NoLookのアプリ画面
-          </figcaption>
-        </figure>
+        </figure><br />
+        <strong>クラス全体の異変に気づく仕組みがない</strong><br />
+        ▶いじめの約64%は「早期に兆候が見えていた」<br />
+        ▶しかし教師が把握できたのはわずか12%<br />
+        <strong>NoLookなら</strong><br />
+        ▶1種間ごとの感情推移<br />
+        ▶ストレス急上昇の検知<br />
+        ▶学級全体のムード可視化により<br />
+        →クラスの変化を"事前に"つかむことができます。<br />
+        <figure style={{ margin: "24px 0" }}>
+          <img
+            src="/images/02.png"
+            alt="NoLookのアプリ画面"
+            style={{ display: "block", width: "100%", height: "auto", borderRadius: "12px" }}
+          />
+        </figure><br />
+        <h2>NoLookが作る未来</h2>
+        <figure style={{ margin: "24px 0" }}>
+          <img
+            src="/images/03.png"
+            alt="NoLookのアプリ画面"
+            style={{ display: "block", width: "100%", height: "auto", borderRadius: "12px" }}
+          />
+        </figure><br />
+        
       </section>
       
 
