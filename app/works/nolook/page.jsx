@@ -17,6 +17,7 @@ export default async function NoLookPage() {
 
       <section  className={styles.hero} style={{ backgroundColor: "#ffb593" }}>
         <h1>NoLook</h1>
+        <p>2025　/　教育活性</p>
       </section>
       <section className={styles.hero}>
         <h2>開発背景</h2><br />
