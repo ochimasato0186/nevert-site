@@ -38,15 +38,36 @@ export default async function NoLookPage() {
         ・友達に誤解されたくない<br />
         ・親に心配させたくない<br />
         その結果、約半数が「相談できない」と答えています。<br />
-        <h3>評価しない・否定しない・気を使わない</h3><br />
+        <h3>評価しない・否定しない・気を使わない</h3>
         <h4>AI非公開日記×感情可視化アプリ「NoLook」</h4><br />
-        <br /><br />
         <h2>NoLookが解決する課題</h2><br />
         <strong>（１）生徒の「本音をだせない」問題</strong><br />
         ▶小中学生の45.8%が「悩みを誰にも言えない」<br />
         →悩みを抱えすぎて、体の不調などにも繋がります。<br />
         ▶SNS相談では約70%以上が「人に言いづらい悩み」<br />
-        ▶
+        ▶重大事案の約30%以上は"前兆が周囲に共有されていなかった"<br />
+        <strong>NoLookでは</strong>
+        AIが優しく寄り添う完全非公開の日記なので人間関係のしがらみなく本音を書ける環境が生まれます<br />
+        <br />
+        <strong>（２）生徒の「気づけない」問題</strong><br />
+        ▶教師の約80%が「生徒の変化把握は難しい」と回答<br />
+        ▶担任1人が扱う相談内容は年間200~400件<br />
+        ▶生徒1人に対して使える時間は1日当たり数十秒<br />
+        <strong>NoLookでは</strong><br />
+        ▶感情分析(6分類)<br />
+        ▶ストレス指数<br />
+        ▶ネガティブワード検知<br />
+        →"見えなかった心の変化"を可視化<br />
+        <figure style={{ margin: "24px 0" }}>
+          <img
+            src="/images/01.png"
+            alt="NoLookのアプリ画面"
+            style={{ display: "block", width: "100%", height: "auto", borderRadius: "12px" }}
+          />
+          <figcaption style={{ fontSize: "13px", marginTop: "8px" }}>
+            NoLookのアプリ画面
+          </figcaption>
+        </figure>
       </section>
       
 
