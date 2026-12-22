@@ -88,7 +88,12 @@ export default async function NoLookPage() {
             style={{ display: "block", width: "100%", height: "auto", borderRadius: "12px" }}
           />
         </figure><br />
-        
+        この流れを実現することで、<br />
+        ▶誰にも相談できなかった子の最初の居場所になる<br />
+        ▶先生の「気づく力」をデータで強化<br />
+        ▶学級崩壊・不登校・いじめの"早期予防につながる"<br />
+        <strong>NoLookは</strong><br />
+        <strong>生徒と先生の間に新しい"橋"を架けるプラットフォームです。</strong><br />
       </section>
       
 
