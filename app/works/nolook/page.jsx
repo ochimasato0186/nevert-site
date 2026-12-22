@@ -19,14 +19,14 @@ export default async function NoLookPage() {
         <h1>NoLook</h1>
         <p>2025　/　教育活性</p>
       </section>
-      <section className={styles.hero}>
+      <section className={styles.hero}　style={{ backgroundColor: "#ffefe8" }}>
         <h2>開発背景</h2><br />
         現在日本では10年前に比べ、不登校者数が約2,4倍に増加している課題があります。<br />
         --さらに--<br />
         ・小学生の不登校者数は約10年で約3倍<br />
         ・中学生は7人に1人が長期欠席経験があり<br />
         ・小中学生の45.8%が「悩みを相談できない」を回答<br />
-        ・いじめの件数が62万～73マン件<br />
+        ・いじめの件数が62万～73万件<br />
         <strong>逆に教師側にも限界がある現状です。</strong><br />
         - 教師1人あたり生徒数：30~40人<br />
         
