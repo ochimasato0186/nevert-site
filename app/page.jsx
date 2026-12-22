@@ -1,5 +1,5 @@
-import { headers } from "next/headers";
-import { userAgentFromString } from "next/server";
+import Link from "next/link";
+import {phoneGate} from "./phone";
 import { features, works, prizes } from "./profile";
 
 function Projects({items}) {
@@ -11,17 +11,10 @@ function Projects({items}) {
 }
 
 export default async function Home(){
-  const ua=userAgentFromString((await headers()).get("user-agent")||"");
-  if(ua.device.type!=="mobile" || ua.isBot) return (
-    <main className="gate">
-      <div><span className="phone" aria-hidden="true"></span>
-        <h1>スマートフォン専用サイト</h1>
-        <p>このページはスマートフォンで開いてください。</p>
-      </div>
-    </main>
-  );
+  const gate=await phoneGate();
+  if(gate) return gate;
   return <main className="site" id="top">
-    <header><b>NEVERT <em>×</em> NextへGo</b><a href="#works">作品を見る ↘</a></header>
+    <header><b>NEVERT <em>×</em> NextへGo</b><Link href="/members">メンバー紹介 →</Link></header>
     <section className="cover">
       <div className="eyebrow"><i/> FUKUOKA, JAPAN</div>
       <h1>NEVERT<br/><span>Next<span className="kana">へ</span>Go</span></h1>
@@ -39,6 +32,7 @@ export default async function Home(){
     <section className="part team" id="next">
       <div className="eyebrow">02　/　TEAM</div><h2>NextへGo</h2>
       <p>福岡を拠点にハッカソンやアプリコンテストに挑む学生チームです。学校生活やお金の学びをテーマに、企画からデザイン、実装、発表までチームで取り組んできました。</p>
+      <Link className="team-link" href="/members">メンバー紹介 <span aria-hidden="true">→</span></Link>
       <h3 id="works">これまでの作品</h3>
       <Projects items={works}/>
     </section>

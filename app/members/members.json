@@ -1,0 +1,26 @@
+[
+  {
+    "id": "member-01",
+    "name": "サンプル A",
+    "periods": [1, 2],
+    "role": "企画・開発",
+    "bio": "ここに自己紹介や担当した作品を入力します。",
+    "draft": true
+  },
+  {
+    "id": "member-02",
+    "name": "サンプル B",
+    "periods": [1],
+    "role": "デザイン",
+    "bio": "",
+    "draft": true
+  },
+  {
+    "id": "member-03",
+    "name": "サンプル C",
+    "periods": [2],
+    "role": "エンジニア",
+    "bio": "",
+    "draft": true
+  }
+]
