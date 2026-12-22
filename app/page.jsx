@@ -35,6 +35,7 @@ export default async function Home(){
       <div className="eyebrow">02　/　TEAM</div><h2>NextへGo</h2>
       <p>福岡を拠点にハッカソンやアプリコンテストに挑む学生チームです。学校生活やお金の学びをテーマに、企画からデザイン、実装、発表までチームで取り組んできました。</p>
       <Link className="team-link" href="/members">メンバー紹介 <span aria-hidden="true">→</span></Link>
+    <Link className="team-link" href="/recruit" style={{background:"var(--red)"}}>メンバー募集 <span aria-hidden="true">→</span></Link>
       <h3 id="works">これまでの作品</h3>
       <div className={styles.list}>
         <Link href="/works/nolook" className={styles.item}>

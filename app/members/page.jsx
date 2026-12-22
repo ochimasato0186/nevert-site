@@ -44,6 +44,9 @@ export default async function Members({searchParams}){
       </article>)}
       {!people.length && <p>{filter ? filter+"期の" : ""}メンバー紹介は準備中です。</p>}
     </section>
+    <div style={{padding:"0 6%"}}>
+    <Link className="team-link" href="/recruit" style={{background:"var(--red)"}}>メンバー募集 <span aria-hidden="true">→</span></Link>
+    </div>
     <footer><b>NextへGo</b><Link href="/#next">チーム紹介に戻る ↑</Link></footer>
   </main>;
 }
