@@ -15,10 +15,10 @@ export default async function NoLookPage() {
         <b>NextへGo</b>
       </header>
 
-      <section>
+      <section  className={styles.hero} style={{ backgroundColor: "#ffb593" }}>
+        <h1>NoLook</h1>
       </section>
-      <section>
-                <h1>NoLook</h1>
+      <section className={styles.hero}>
         <h2>開発背景</h2><br />
         現在日本では10年前に比べ、不登校者数が約2,4倍に増加している課題があります。<br />
         --さらに--<br />
