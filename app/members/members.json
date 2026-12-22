@@ -8,7 +8,7 @@
     ],
     "role": "リーダー(1期,2期),フロント,デザイナー",
     "bio": "ここに自己紹介や担当した作品を入力します。",
-    "draft": true,
+    "draft": false,
     "school": "麻生情報ビジネス専門学校"
   },
   {
@@ -20,7 +20,7 @@
     ],
     "role": "副リーダー(1期,2期),フロント",
     "bio": "",
-    "draft": true,
+    "draft": false,
     "school": "福岡工業大学"
   },
   {
@@ -31,7 +31,7 @@
     ],
     "role": "フロント",
     "bio": "",
-    "draft": true,
+    "draft": false,
     "school": "麻生情報ビジネス専門学校"
   },
   {
@@ -42,7 +42,7 @@
     ],
     "role": "バック,AI",
     "bio": "",
-    "draft": true,
+    "draft": false,
     "school": "KCS北九州情報専門学校"
   },
     {
@@ -53,7 +53,7 @@
     ],
     "role": "バック",
     "bio": "",
-    "draft": true,
+    "draft": false,
     "school": "福岡工業大学"
   },
     {
@@ -64,7 +64,7 @@
     ],
     "role": "バック,AI",
     "bio": "",
-    "draft": true,
+    "draft": false,
     "school": "麻生情報ビジネス専門学校"
   },
     {
@@ -75,7 +75,7 @@
     ],
     "role": "バック",
     "bio": "",
-    "draft": true,
+    "draft": false,
     "school": "九州工業大学　大学院"
   },
     {
@@ -86,7 +86,7 @@
     ],
     "role": "AI",
     "bio": "",
-    "draft": true,
+    "draft": false,
     "school": "北九州高専"
   },
     {
@@ -97,7 +97,7 @@
     ],
     "role": "PM",
     "bio": "",
-    "draft": true,
+    "draft": false,
     "school": "上智福岡高校"
   }
 ]
