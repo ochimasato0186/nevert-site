@@ -1,6 +1,6 @@
 import Link from "next/link";
 import {phoneGate} from "./phone";
-import works from "./works/works.json";
+
 import styles from "./works/works.module.css";
 import { features, prizes } from "./profile";
 
@@ -37,10 +37,14 @@ export default async function Home(){
       <Link className="team-link" href="/members">メンバー紹介 <span aria-hidden="true">→</span></Link>
       <h3 id="works">これまでの作品</h3>
       <div className={styles.list}>
-        {works.map(work=><Link key={work.slug} href={"/works/"+work.slug} className={styles.item}>
-          <span><strong>{work.name}</strong><small>{work.tag}</small></span>
+        <Link href="/works/nolook" className={styles.item}>
+          <span><strong>NoLook</strong><small>2024 – 2025　/　学校生活</small></span>
           <span className={styles.arrow} aria-hidden="true">→</span>
-        </Link>)}
+        </Link>
+        <Link href="/works/kabuyahime" className={styles.item}>
+          <span><strong>株や姫</strong><small>2026　/　金融教育</small></span>
+          <span className={styles.arrow} aria-hidden="true">→</span>
+        </Link>
       </div>
     </section>
     <section className="part awards">
