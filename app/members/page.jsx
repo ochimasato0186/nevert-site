@@ -37,6 +37,7 @@ export default async function Members({searchParams}){
               <b data-period={n} key={n}>{n}期</b>)}
           </div>
           <h2>{person.name}</h2>
+          {person.school?.trim() && <p style={{overflowWrap:"anywhere",fontSize:"13px",color:"var(--lilac)"}}>{person.school.trim()}</p>}
           {person.role && <p>{person.role}</p>}
         </div>
         {person.bio && <p className="bio">{person.bio}</p>}

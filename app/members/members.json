@@ -1,26 +1,103 @@
 [
   {
     "id": "member-01",
-    "name": "サンプル A",
-    "periods": [1, 2],
-    "role": "企画・開発",
+    "name": "越智　祐仁",
+    "periods": [
+      1,
+      2
+    ],
+    "role": "リーダー(1期,2期),フロント,デザイナー",
     "bio": "ここに自己紹介や担当した作品を入力します。",
-    "draft": true
+    "draft": true,
+    "school": "麻生情報ビジネス専門学校"
   },
   {
     "id": "member-02",
-    "name": "サンプル B",
-    "periods": [1],
-    "role": "デザイン",
+    "name": "塚本　瑞己",
+    "periods": [
+      1,
+      2
+    ],
+    "role": "副リーダー(1期,2期),フロント",
     "bio": "",
-    "draft": true
+    "draft": true,
+    "school": "福岡工業大学"
   },
   {
     "id": "member-03",
-    "name": "サンプル C",
-    "periods": [2],
-    "role": "エンジニア",
+    "name": "森田　悠也",
+    "periods": [
+      1
+    ],
+    "role": "フロント",
     "bio": "",
-    "draft": true
+    "draft": true,
+    "school": "麻生情報ビジネス専門学校"
+  },
+  {
+    "id": "member-04",
+    "name": "松浦　軌琉亜",
+    "periods": [
+      1
+    ],
+    "role": "バック,AI",
+    "bio": "",
+    "draft": true,
+    "school": "KCS北九州情報専門学校"
+  },
+    {
+    "id": "member-05",
+    "name": "實松　侑太",
+    "periods": [
+      1
+    ],
+    "role": "バック",
+    "bio": "",
+    "draft": true,
+    "school": "福岡工業大学"
+  },
+    {
+    "id": "member-06",
+    "name": "鶴田　桜子",
+    "periods": [
+      1
+    ],
+    "role": "バック,AI",
+    "bio": "",
+    "draft": true,
+    "school": "麻生情報ビジネス専門学校"
+  },
+    {
+    "id": "member-07",
+    "name": "古谷　瑠那",
+    "periods": [
+      2
+    ],
+    "role": "バック",
+    "bio": "",
+    "draft": true,
+    "school": "九州工業大学　大学院"
+  },
+    {
+    "id": "member-08",
+    "name": "安部　浩志郎",
+    "periods": [
+      2
+    ],
+    "role": "AI",
+    "bio": "",
+    "draft": true,
+    "school": "北九州高専"
+  },
+    {
+    "id": "member-09",
+    "name": "合田　良美",
+    "periods": [
+      2
+    ],
+    "role": "PM",
+    "bio": "",
+    "draft": true,
+    "school": "上智福岡高校"
   }
 ]
