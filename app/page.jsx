@@ -1,6 +1,8 @@
 import Link from "next/link";
 import {phoneGate} from "./phone";
-import { features, works, prizes } from "./profile";
+import works from "./works/works.json";
+import styles from "./works/works.module.css";
+import { features, prizes } from "./profile";
 
 function Projects({items}) {
   return items.map(([name,tag,description],i)=>
@@ -34,7 +36,12 @@ export default async function Home(){
       <p>福岡を拠点にハッカソンやアプリコンテストに挑む学生チームです。学校生活やお金の学びをテーマに、企画からデザイン、実装、発表までチームで取り組んできました。</p>
       <Link className="team-link" href="/members">メンバー紹介 <span aria-hidden="true">→</span></Link>
       <h3 id="works">これまでの作品</h3>
-      <Projects items={works}/>
+      <div className={styles.list}>
+        {works.map(work=><Link key={work.slug} href={"/works/"+work.slug} className={styles.item}>
+          <span><strong>{work.name}</strong><small>{work.tag}</small></span>
+          <span className={styles.arrow} aria-hidden="true">→</span>
+        </Link>)}
+      </div>
     </section>
     <section className="part awards">
       <div className="eyebrow">03　/　AWARDS</div>
